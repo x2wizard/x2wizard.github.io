@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_etc/vertica_qna/
+sitemap: false
 title:  "Vertica Q&A"
 excerpt: "Vertica Q&A는 메일로 문의해 주세요"
 #toc: true #heading 리스트 사이즈 바

@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1090/
+sitemap: false
 title:  "데이터베이스 사용자 및 권한"
 excerpt: "버티카의 데이터베이스 사용자 및 권한에 대한 설명."
 toc: true 

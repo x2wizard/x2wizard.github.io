@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_etc/markdown_template/
+sitemap: false
 title:  "markdown 표기 샘플"
 excerpt: "markdown 표기 샘플 입니다."
 author: another_author

@@ -1,7 +1,9 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_etc/
+sitemap: false
 title: "Posts by etc"
 #permalink: /categories/etc/
-layout: single #category
 author_profile: true
 taxonomy: vertica_etc
 ---

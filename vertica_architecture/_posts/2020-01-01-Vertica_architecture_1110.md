@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1110/
+sitemap: false
 title:  "리소스 관리"
 excerpt: "버티카의 리소스 관리."
 toc: true 

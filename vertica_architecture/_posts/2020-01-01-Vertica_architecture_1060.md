@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1060/
+sitemap: false
 title:  "에포크(Epoch)"
 excerpt: "버티카에서는 에포크(Epoch)이라는 데이터의 논리적 타임 스탬프를 나타내는 64bit 숫자를 가지고 있다."
 toc: true 

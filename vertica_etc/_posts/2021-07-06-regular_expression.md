@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_etc/regular_expression/
+sitemap: false
 title:  "정규 표현식"
 excerpt: "정규 표현식 입니다."
 toc: true #heading 리스트 사이즈 바

@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1030/
+sitemap: false
 title:  "table과 projection object 계층 구조"
 excerpt: "Vertica table과 projection object 계층 구조"
 toc: true 

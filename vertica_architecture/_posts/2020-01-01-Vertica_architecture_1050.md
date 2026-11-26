@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1050/
+sitemap: false
 title:  "Query Execution Workflow"
 excerpt: "Vertica Query Execution Workflow"
 toc: true 

@@ -1,6 +1,8 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/
+sitemap: false
 title: "Posts by vertica architecture"
-layout: category
 permalink: /category/vertica_architecture
 author_profile: true
 taxonomy: vertica_architecture

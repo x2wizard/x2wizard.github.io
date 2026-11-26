@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1080/
+sitemap: false
 title:  "데이터 삭제"
 excerpt: "버티카에서 데이터 삭제시 생성되는 delete vector에 대한 설명."
 toc: true 

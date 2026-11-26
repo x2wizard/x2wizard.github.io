@@ -1,6 +1,8 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_use/
+sitemap: false
 title: "Posts by vertica use"
-layout: single #category
 author_profile: true
 taxonomy: vertica_use
 ---

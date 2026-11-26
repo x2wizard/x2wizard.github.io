@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1000/
+sitemap: false
 title:  "Vertica 소개"
 excerpt: "Vertica 기본 소개"
 toc: true #heading 리스트 사이즈 바

@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1010/
+sitemap: false
 title:  "Vertica 기본 아키텍처"
 excerpt: "Vertica 기본 아키텍처"
 toc: true 

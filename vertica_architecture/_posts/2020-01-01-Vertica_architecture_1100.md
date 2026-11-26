@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1100/
+sitemap: false
 title:  "테이블 접근 권한"
 excerpt: "버티카의 테이블 접근 권한 및 권한 상속에 대한 설명."
 toc: true 

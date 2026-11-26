@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_etc/vertica_monitoring/
+sitemap: false
 title:  "버티카 모니터링을 위한 자원 수집 및 Grafana 활용"
 excerpt: "버티카 모니터링을 위한 자원 수집 및 Grafana 활용"
 toc: true 

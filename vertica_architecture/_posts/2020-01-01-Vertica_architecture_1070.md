@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1070/
+sitemap: false
 title:  "Partitioning Tables"
 excerpt: "테이블 partition과 segmentation에 대한 비교 및 partition장단점등을 소개한다."
 toc: true 

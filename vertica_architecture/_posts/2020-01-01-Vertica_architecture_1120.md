@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1120/
+sitemap: false
 title:  "backup 및 restore"
 excerpt: "버티카의 backup 및 restore에 대한 설명."
 toc: true 

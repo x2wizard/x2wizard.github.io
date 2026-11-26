@@ -1,0 +1,6 @@
+# GTG Vertica 블로그
+
+> 이 블로그는 https://x2wizard.github.io/vertica/ 로 이전했습니다. 이 주소의 옛 글들은 모두 새 주소로 리다이렉트됩니다.
+
+- [새 블로그 llms.txt](https://x2wizard.github.io/vertica/llms.txt): 새 사이트의 전체 문서 안내
+- [새 블로그 홈](https://x2wizard.github.io/vertica/)

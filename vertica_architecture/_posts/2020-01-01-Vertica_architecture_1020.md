@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1020/
+sitemap: false
 title:  "Projection 소개"
 excerpt: "Projection 소개"
 toc: true 

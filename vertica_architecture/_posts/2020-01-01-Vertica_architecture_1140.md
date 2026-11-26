@@ -1,4 +1,7 @@
 ---
+layout: redirect
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1140/
+sitemap: false
 title:  "버티카 Eon mode"
 excerpt: "버티카의 Eon mode에 대한 소개"
 toc: true 
