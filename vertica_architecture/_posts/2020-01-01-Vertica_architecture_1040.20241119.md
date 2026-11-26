@@ -1,6 +1,6 @@
 ---
 layout: redirect
-redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_1040/
+redirect_to: https://x2wizard.github.io/vertica/vertica_architecture/vertica_architecture_104020241119/
 sitemap: false
 title:  "데이터 적재"
 excerpt: "Vertica 데이터 적재"
